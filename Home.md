@@ -1,1 +1,1 @@
-Welcome to the jsfiddle-issues wiki!
+Official docs [can be found here](https://docs.jsfiddle.net).
