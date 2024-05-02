@@ -1,1 +1,1 @@
-Official docs [can be found here](https://docs.jsfiddle.net).
+Official docs [can be found here](https://docs.jsfiddle.net) but aiming to move them here.
