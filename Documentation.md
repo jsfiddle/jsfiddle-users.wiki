@@ -83,3 +83,19 @@ Add resource by:
 - **CDNJS** – just start typing a library name and an auto-compelete will suggest libraries you and insert:
 
 <img src="https://github.com/jsfiddle/jsfiddle-users/assets/34213/4f1564be-2924-49b1-8a29-1f4d3749645d" width="350">
+
+# Embedding fiddles
+
+<img src="https://github.com/jsfiddle/jsfiddle-users/assets/34213/e6a607ed-0e41-42f8-a3d9-a25f6231f2d1" width="600">
+
+## Embed options
+
+Embed has a few visual options:
+
+- **Tabs** – Pick which tabs to include in the embed
+- **Visual** – Light or dark theme, and specific color accents (hex code)
+- **Embed snippet** – embed can be used as an `iframe` or `script`. The benefit of using script is that it's not blocking rendering and height can be automatically adjusted, so it fits the code in each tab.
+
+## Changing tabs order
+
+In example if to show the result as the first tab add `result,js,html,css` to the URL: `<iframe src="http://jsfiddle.net/zalun/NmudS/embedded/result,js,html,css/">`
