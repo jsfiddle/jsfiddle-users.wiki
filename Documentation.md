@@ -30,3 +30,13 @@ Once you enter code, just hit Run in the top actions bar, and the fourth panel w
 If you're working a fiddle and updating it, the version number will increase, sometimes if you're satisfied with the code you have it's good to save it so that the version numbers are hidden, and the version you've set as base will become the default one.
 
 For example if you have a fiddle `jsfiddle.net/oskar/aba321/23` setting as base will make the 23 version accessible at `jsfiddle.net/oskar/aba321`
+
+# Panels settings
+
+## HTML panel
+
+- **Language** – `HTML` or `HAML`
+- **Doctype** – documents doctype, ie. `HTML5`, `XHTML`, etc
+- **Body tag attributes** – additional attributes on the `<body>` tag, for example adding `data-custom-theme="dark"` would produce `<body data-custom-theme="dark">`
+
+<img src="https://github.com/jsfiddle/jsfiddle-users/assets/34213/709c460c-439d-49ae-bc10-5a645d954664" width="300">
