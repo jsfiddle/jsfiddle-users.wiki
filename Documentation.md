@@ -6,7 +6,7 @@ How to get started with JSFiddle
 
 Opening an empty fiddle will give you the option to start fresh or create a fiddle from our boilerplates:
 
-![Screenshot 2024-05-14 at 15 12 22](https://github.com/jsfiddle/jsfiddle-users/assets/34213/2458bcff-a6dc-4a5f-bea9-2a5f6201c48d)
+<img src="https://github.com/jsfiddle/jsfiddle-users/assets/34213/2458bcff-a6dc-4a5f-bea9-2a5f6201c48d" width="600">
 
 ## Entering and running code
 
@@ -66,7 +66,20 @@ Grids are fully resizable. As an addition resizing the **Results panel will tell
 
 There are two themes to choose from: **Dark** (default) and **Light**. 
 
-<img src="https://github.com/jsfiddle/jsfiddle-users/assets/34213/47f2fe6d-ae58-459a-9950-f23052866965" width="400">
+<img src="https://github.com/jsfiddle/jsfiddle-users/assets/34213/47f2fe6d-ae58-459a-9950-f23052866965" width="600">
 
+# Fiddle meta
 
+- **Title** – Title of the fiddle will be displayed on your public profile
+- **Description** – well, the description of the fiddle. It will be displayed in your public fiddle list
 
+> NOTE: description field will be retired in 2024, in favor of a single title field.
+
+# External resources
+
+Add resource by:
+
+- **URL from the web** – this will embed the specific URL in your fiddle.
+- **CDNJS** – just start typing a library name and an auto-compelete will suggest libraries you and insert:
+
+<img src="https://github.com/jsfiddle/jsfiddle-users/assets/34213/4f1564be-2924-49b1-8a29-1f4d3749645d" width="350">
