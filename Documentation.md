@@ -39,4 +39,34 @@ For example if you have a fiddle `jsfiddle.net/oskar/aba321/23` setting as base 
 - **Doctype** – documents doctype, ie. `HTML5`, `XHTML`, etc
 - **Body tag attributes** – additional attributes on the `<body>` tag, for example adding `data-custom-theme="dark"` would produce `<body data-custom-theme="dark">`
 
-<img src="https://github.com/jsfiddle/jsfiddle-users/assets/34213/709c460c-439d-49ae-bc10-5a645d954664" width="300">
+<img src="https://github.com/jsfiddle/jsfiddle-users/assets/34213/709c460c-439d-49ae-bc10-5a645d954664" width="350">
+
+## CSS panel
+
+- **Language** – `CSS` or a few preprocessors `SCSS`, `SASS`, `PostCSS`
+- **Options** – additional options, like the ability to normalize (reset) CSS
+
+<img src="https://github.com/jsfiddle/jsfiddle-users/assets/34213/a0064f30-43ef-432d-bf7d-285e05437398" width="350">
+
+## JavaScript panel
+
+- **Language** – Preprocessor, ie `CoffeeScript`, `TypeScript`, `Babel`, `Vue`, `React`, etc.
+- **Frameworks & Extensions** – many commonly used JS frameworks (and their extensions)
+- **Framework `<script>` attribute** – attribute added to the included framework script tag, ie `<script src="..." data-angular-custom-thingy>`
+
+<img src="https://github.com/jsfiddle/jsfiddle-users/assets/34213/266c7af7-7336-4319-8904-1523840699d6" width="350">
+
+# Editor settings
+
+## Layout and themes
+
+JSFiddle allows you to switch the layout of the editor from the classic 2x2 grid to something that suits your needs. In addition to the grids mode it also has a **tabbed mode**.
+
+Grids are fully resizable. As an addition resizing the **Results panel will tell you its width** (handy for working on media queries).
+
+There are two themes to choose from: **Dark** (default) and **Light**. 
+
+<img src="https://github.com/jsfiddle/jsfiddle-users/assets/34213/47f2fe6d-ae58-459a-9950-f23052866965" width="400">
+
+
+
